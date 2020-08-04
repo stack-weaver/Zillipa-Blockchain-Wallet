@@ -1,6 +1,8 @@
 import React from 'react';
 import { View, StyleSheet } from 'react-native';
 
+import { colors } from 'src/styles';
+
 export const HomePage = () => {
 
   return (
@@ -11,6 +13,6 @@ export const HomePage = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#50B9DE'
+    backgroundColor: colors.primary
   }
 });
