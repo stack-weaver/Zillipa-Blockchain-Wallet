@@ -11,14 +11,6 @@ import { View, StyleSheet, Text } from 'react-native';
 // import { useTheme } from '@react-navigation/native';
 
 import { colors } from '../styles';
-import { WalletControler } from '../lib/controller';
-
-const wallet = new WalletControler();
-
-// wallet
-//   .generateMnemonic()
-//   .then(console.log);
-
 
 export const HomePage = () => {
   // const { colors } = useTheme();
