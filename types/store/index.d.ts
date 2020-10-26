@@ -10,3 +10,4 @@
 export * from './account';
 export * from './contact';
 export * from './settings';
+export * from './token';
