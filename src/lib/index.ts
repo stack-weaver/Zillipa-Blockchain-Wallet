@@ -6,4 +6,6 @@
  * -----
  * Copyright (c) 2020 ZilPay
  */
-export * from './storage/storage';
+export * from './storage';
+export * from './controller';
+export * from './crypto';
