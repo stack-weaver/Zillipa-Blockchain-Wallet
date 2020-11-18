@@ -7,7 +7,7 @@
  * Copyright (c) 2020 ZilPay
  */
 
-export enum AddressFormats {
-  bech32,
-  base16
-}
+export const ADDRESS_FORMATS = [
+  'bech32',
+  'base16'
+];
