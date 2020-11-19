@@ -13,3 +13,4 @@ export * from './settings';
 export * from './token';
 export * from './network';
 export * from './gas';
+export * from './connect';
