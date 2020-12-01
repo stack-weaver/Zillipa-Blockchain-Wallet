@@ -9,10 +9,9 @@
 
 import React from 'react';
 import {
-  View,
+  SafeAreaView,
   StyleSheet
 } from 'react-native';
-import { WebView } from 'react-native-webview';
 
 import { theme } from 'app/styles';
 
@@ -22,13 +21,7 @@ const INJECTED_JAVASCRIPT = `(function() {
 
 export const BrowserPage = () => {
   return (
-    <WebView
-        source={{
-          uri: 'https://zilpay.xyz'
-        }}
-        injectedJavaScriptBeforeContentLoaded={INJECTED_JAVASCRIPT}
-        style={styles.container}
-      />
+    <SafeAreaView style={styles.container} />
   );
 };
 
