@@ -11,3 +11,4 @@ export * from './apps';
 export * from './favorites';
 export * from './card-item';
 export * from './app-itmem';
+export * from './view-bar';
